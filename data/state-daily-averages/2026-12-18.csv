@@ -1,0 +1,52 @@
+State-Name,State-Abbreviation,Regular,Mid-Grade,Premium,Diesel,Currency,Unit,Date
+Alabama,AL,3.0584,3.5553,3.9609,4.8704,U.S Dollar,US Gallon,2026-12-18
+Alaska,AK,3.8922,4.0858,4.3448,5.4405,U.S Dollar,US Gallon,2026-12-18
+Arizona,AZ,3.522,3.8795,4.2083,5.1934,U.S Dollar,US Gallon,2026-12-18
+Arkansas,AR,2.9424,3.4431,3.8364,4.6041,U.S Dollar,US Gallon,2026-12-18
+California,CA,5.1499,5.3883,5.5852,6.8986,U.S Dollar,US Gallon,2026-12-18
+Colorado,CO,2.9745,3.3586,3.6839,4.5239,U.S Dollar,US Gallon,2026-12-18
+Connecticut,CT,3.5159,4.248,4.6544,5.6962,U.S Dollar,US Gallon,2026-12-18
+Delaware,DE,3.2159,3.8419,4.1219,5.3438,U.S Dollar,US Gallon,2026-12-18
+District of Columbia,DC,3.8323,4.5076,4.8075,6.0677,U.S Dollar,US Gallon,2026-12-18
+Florida,FL,3.3331,3.8222,4.156,5.0897,U.S Dollar,US Gallon,2026-12-18
+Georgia,GA,2.8783,3.373,3.8149,4.7027,U.S Dollar,US Gallon,2026-12-18
+Hawaii,HI,5.5259,5.7921,6.054,7.1705,U.S Dollar,US Gallon,2026-12-18
+Idaho,ID,3.1734,3.4865,3.7342,4.9835,U.S Dollar,US Gallon,2026-12-18
+Illinois,IL,3.5771,4.2138,4.7723,5.112,U.S Dollar,US Gallon,2026-12-18
+Indiana,IN,3.4137,4.0167,4.5379,5.2253,U.S Dollar,US Gallon,2026-12-18
+Iowa,IA,2.9063,3.2896,3.8191,4.5164,U.S Dollar,US Gallon,2026-12-18
+Kansas,KS,2.9881,3.3656,3.7226,4.3927,U.S Dollar,US Gallon,2026-12-18
+Kentucky,KY,2.9784,3.5457,3.998,4.8326,U.S Dollar,US Gallon,2026-12-18
+Louisiana,LA,3.0191,3.5406,3.9561,4.7321,U.S Dollar,US Gallon,2026-12-18
+Maine,ME,3.3994,3.957,4.45,5.4949,U.S Dollar,US Gallon,2026-12-18
+Maryland,MD,3.2804,3.872,4.2084,5.3808,U.S Dollar,US Gallon,2026-12-18
+Massachusetts,MA,3.4172,4.1116,4.5146,5.5157,U.S Dollar,US Gallon,2026-12-18
+Michigan,MI,3.3911,4.053,4.6607,5.1691,U.S Dollar,US Gallon,2026-12-18
+Minnesota,MN,3.0313,3.5121,4.0361,4.7533,U.S Dollar,US Gallon,2026-12-18
+Mississippi,MS,3.0899,3.5723,3.9817,4.7451,U.S Dollar,US Gallon,2026-12-18
+Missouri,MO,2.9549,3.3489,3.6988,4.5336,U.S Dollar,US Gallon,2026-12-18
+Montana,MT,3.2826,3.5861,3.9575,4.5181,U.S Dollar,US Gallon,2026-12-18
+Nebraska,NE,3.1552,3.4439,3.9291,4.5446,U.S Dollar,US Gallon,2026-12-18
+Nevada,NV,4.2499,4.57,4.8908,5.9228,U.S Dollar,US Gallon,2026-12-18
+New Hampshire,NH,3.3934,4.0277,4.4745,5.4314,U.S Dollar,US Gallon,2026-12-18
+New Jersey,NJ,3.4346,4.0876,4.3931,5.3124,U.S Dollar,US Gallon,2026-12-18
+New Mexico,NM,3.1476,3.5829,3.9053,4.707,U.S Dollar,US Gallon,2026-12-18
+New York,NY,3.6462,4.242,4.6379,5.8166,U.S Dollar,US Gallon,2026-12-18
+North Carolina,NC,3.1872,3.6703,4.0677,4.8791,U.S Dollar,US Gallon,2026-12-18
+North Dakota,ND,3.0511,3.4526,3.8065,4.6996,U.S Dollar,US Gallon,2026-12-18
+Ohio,OH,2.689,3.2363,3.778,4.9186,U.S Dollar,US Gallon,2026-12-18
+Oklahoma,OK,2.8225,3.2608,3.5653,4.2071,U.S Dollar,US Gallon,2026-12-18
+Oregon,OR,3.7794,4.0428,4.3333,5.6296,U.S Dollar,US Gallon,2026-12-18
+Pennsylvania,PA,3.6736,4.165,4.5645,5.8304,U.S Dollar,US Gallon,2026-12-18
+Rhode Island,RI,3.3528,4.1223,4.4792,5.3465,U.S Dollar,US Gallon,2026-12-18
+South Carolina,SC,3.0776,3.5698,3.9547,4.6678,U.S Dollar,US Gallon,2026-12-18
+South Dakota,SD,3.0094,3.2702,3.7447,4.5388,U.S Dollar,US Gallon,2026-12-18
+Tennessee,TN,3.0358,3.5722,3.9719,4.8593,U.S Dollar,US Gallon,2026-12-18
+Texas,TX,2.9417,3.478,3.8608,4.5438,U.S Dollar,US Gallon,2026-12-18
+Utah,UT,3.1381,3.4094,3.6595,4.9292,U.S Dollar,US Gallon,2026-12-18
+Vermont,VT,3.585,4.2073,4.657,5.4356,U.S Dollar,US Gallon,2026-12-18
+Virginia,VA,3.311,3.8494,4.2377,5.4433,U.S Dollar,US Gallon,2026-12-18
+Washington,WA,4.1393,4.457,4.7103,6.0647,U.S Dollar,US Gallon,2026-12-18
+West Virginia,WV,3.3328,3.7601,4.2009,5.4804,U.S Dollar,US Gallon,2026-12-18
+Wisconsin,WI,3.0025,3.6172,4.1748,4.8344,U.S Dollar,US Gallon,2026-12-18
+Wyoming,WY,3.2736,3.5716,3.8443,4.9766,U.S Dollar,US Gallon,2026-12-18
