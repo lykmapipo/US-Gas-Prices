@@ -1,0 +1,475 @@
+State-Name,State-Abbreviation,Metro-Name,Regular,Mid-Grade,Premium,Diesel,Currency,Unit,Date
+Alabama,AL,Anniston-Oxford,2.9811,3.4709,3.9221,4.8192,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Auburn,3.0532,3.4881,3.9804,4.8003,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Birmingham,3.0824,3.6249,4.0366,4.9292,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Daphne-Fairhope-Foley,3.0735,3.5621,3.9802,4.7422,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Decatur,3.0267,3.5157,3.9178,4.8538,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Dothan,3.1104,3.5828,4.0641,4.988,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Florence-Muscle Shoals,2.9898,3.4378,3.8357,4.9354,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Gadsden,2.9593,3.5499,3.9342,4.8184,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Huntsville,3.0342,3.5347,3.8631,5.0604,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Mobile,3.0341,3.5555,3.9541,4.77,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Montgomery,3.1156,3.5728,4.0458,4.8982,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Russell County,3.1544,3.8032,4.2436,5.0497,U.S Dollar,US Gallon,2026-12-17
+Alabama,AL,Tuscaloosa,3.0562,3.5619,3.9035,5.0164,U.S Dollar,US Gallon,2026-12-17
+Alaska,AK,Anchorage,3.7664,4.0697,4.3169,5.3973,U.S Dollar,US Gallon,2026-12-17
+Alaska,AK,Fairbanks,3.769,3.9634,4.1914,5.4521,U.S Dollar,US Gallon,2026-12-17
+Alaska,AK,Juneau,4.292,4.451,4.5233,6.089,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,East Valley,3.5215,3.9348,4.2539,5.1935,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Flagstaff,3.675,3.96,4.3361,5.3109,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Glendale,3.4235,3.822,4.1281,5.1598,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Lake Havasu-Kingman,3.5884,3.8163,4.1303,5.479,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Peoria,3.4372,3.849,4.1793,5.2456,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Phoenix Proper,3.4842,3.8845,4.2289,5.158,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Phoenix-Mesa,3.492,3.9038,4.2315,5.1645,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Pima County,3.3825,3.7548,4.0605,5.1561,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Prescott,3.9061,4.219,4.567,5.6106,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Scottsdale,3.7359,4.1309,4.4369,5.4122,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Sierra Vista-Douglas,3.4307,3.7485,4.0585,5.1683,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Tucson,3.3611,3.735,4.0417,5.1322,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,West Valley,3.4204,3.8346,4.1442,5.1928,U.S Dollar,US Gallon,2026-12-17
+Arizona,AZ,Yuma,3.6557,4.0727,4.4436,5.509,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Fayetteville-Springdale-Rogers,2.9499,3.3619,3.6873,4.5495,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Fort Smith (AR only),2.9236,3.4413,3.771,4.6684,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Hot Springs,2.8759,3.4726,3.8894,4.6687,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Jonesboro,2.9913,3.3869,3.8842,4.6906,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Little Rock-North Little Rock,2.9016,3.4293,3.7813,4.5536,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Pine Bluff,2.9625,3.409,3.9618,4.594,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,Texarkana (AR only),3.0367,3.6109,4.024,4.6409,U.S Dollar,US Gallon,2026-12-17
+Arkansas,AR,West Memphis,3.0816,3.5328,4.06,4.8716,U.S Dollar,US Gallon,2026-12-17
+California,CA,Bakersfield,5.3356,5.5871,5.789,7.0519,U.S Dollar,US Gallon,2026-12-17
+California,CA,Chico-Paradise,4.9623,5.1718,5.3445,6.7663,U.S Dollar,US Gallon,2026-12-17
+California,CA,El Centro,4.8211,4.9422,5.2606,7.0095,U.S Dollar,US Gallon,2026-12-17
+California,CA,Fresno,5.1244,5.348,5.5734,6.8155,U.S Dollar,US Gallon,2026-12-17
+California,CA,Hanford-Corcoran,5.0106,5.2769,5.4916,6.8698,U.S Dollar,US Gallon,2026-12-17
+California,CA,Los Angeles-Long Beach,5.2237,5.4687,5.6523,7.2749,U.S Dollar,US Gallon,2026-12-17
+California,CA,Madera-Chowchilla,5.1,5.3011,5.601,6.819,U.S Dollar,US Gallon,2026-12-17
+California,CA,Merced,5.038,5.4088,5.6419,7.2627,U.S Dollar,US Gallon,2026-12-17
+California,CA,Modesto,4.9298,5.2512,5.4809,6.815,U.S Dollar,US Gallon,2026-12-17
+California,CA,Napa,5.3599,5.5555,5.7248,6.5644,U.S Dollar,US Gallon,2026-12-17
+California,CA,Oakland,5.2141,5.4901,5.6943,6.8563,U.S Dollar,US Gallon,2026-12-17
+California,CA,Orange County,5.1083,5.3367,5.5081,7.0781,U.S Dollar,US Gallon,2026-12-17
+California,CA,Redding,4.9255,5.1192,5.2584,6.5174,U.S Dollar,US Gallon,2026-12-17
+California,CA,Riverside,5.0028,5.2595,5.4411,6.8929,U.S Dollar,US Gallon,2026-12-17
+California,CA,Sacramento,5.078,5.3105,5.5403,6.6812,U.S Dollar,US Gallon,2026-12-17
+California,CA,Salinas,5.2688,5.4593,5.6451,6.9731,U.S Dollar,US Gallon,2026-12-17
+California,CA,San Bernardino,5.0559,5.2574,5.4421,6.9354,U.S Dollar,US Gallon,2026-12-17
+California,CA,San Diego,5.2808,5.5008,5.6832,7.1511,U.S Dollar,US Gallon,2026-12-17
+California,CA,San Francisco,5.3238,5.5288,5.7306,6.509,U.S Dollar,US Gallon,2026-12-17
+California,CA,San Jose,5.1721,5.4043,5.6005,6.6641,U.S Dollar,US Gallon,2026-12-17
+California,CA,San Luis Obispo-Atascadero-Paso Robles,5.3251,5.5547,5.7749,6.8192,U.S Dollar,US Gallon,2026-12-17
+California,CA,San Rafael,5.2234,5.4439,5.6779,6.2476,U.S Dollar,US Gallon,2026-12-17
+California,CA,Santa Barbara-Santa Maria-Lompoc,5.1659,5.3904,5.5577,7.0988,U.S Dollar,US Gallon,2026-12-17
+California,CA,Santa Cruz-Watsonville,5.2033,5.4851,5.6988,7.2297,U.S Dollar,US Gallon,2026-12-17
+California,CA,Santa Rosa,5.3023,5.5182,5.7013,6.5446,U.S Dollar,US Gallon,2026-12-17
+California,CA,Stockton-Lodi,4.893,5.2114,5.4327,6.5565,U.S Dollar,US Gallon,2026-12-17
+California,CA,Vallejo-Fairfield,5.0775,5.3352,5.5247,6.5363,U.S Dollar,US Gallon,2026-12-17
+California,CA,Ventura,5.1682,5.4091,5.5908,7.214,U.S Dollar,US Gallon,2026-12-17
+California,CA,Visalia-Tulare-Porterville,5.0291,5.2769,5.5235,6.6904,U.S Dollar,US Gallon,2026-12-17
+California,CA,Yolo,4.9734,5.1935,5.4839,6.5157,U.S Dollar,US Gallon,2026-12-17
+California,CA,Yuba City,4.8253,5.1531,5.3723,6.6641,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Boulder-Longmont,3.014,3.463,3.7966,4.7632,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Colorado Springs,2.7436,3.14,3.4661,4.4122,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Denver,2.8315,3.26,3.5915,4.2977,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Durango,3.6373,3.8852,4.1936,5.1499,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Fort Collins-Loveland,2.9734,3.3746,3.6823,4.8167,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Glenwood Springs,3.8523,4.4619,4.715,5.7268,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Grand Junction (CO only),3.1417,3.4912,3.868,5.0151,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Greeley,2.7551,3.1686,3.4751,3.9595,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Pueblo,2.7472,3.1337,3.499,4.2437,U.S Dollar,US Gallon,2026-12-17
+Colorado,CO,Vail,3.5626,4.0172,4.3263,4.7147,U.S Dollar,US Gallon,2026-12-17
+Connecticut,CT,Bridgeport,3.6457,4.3758,4.7996,5.8284,U.S Dollar,US Gallon,2026-12-17
+Connecticut,CT,Hartford,3.5072,4.2585,4.6688,5.7406,U.S Dollar,US Gallon,2026-12-17
+Connecticut,CT,Lower Fairfield County,3.5982,4.3167,4.7371,5.769,U.S Dollar,US Gallon,2026-12-17
+Connecticut,CT,New Haven-Meriden,3.5064,4.2559,4.6071,5.6699,U.S Dollar,US Gallon,2026-12-17
+Connecticut,CT,New London-Norwich (CT only),3.4933,4.1356,4.552,5.662,U.S Dollar,US Gallon,2026-12-17
+Connecticut,CT,Windham,3.5312,4.2466,4.4771,5.654,U.S Dollar,US Gallon,2026-12-17
+Delaware,DE,Dover,3.2088,3.7093,4.0331,5.3472,U.S Dollar,US Gallon,2026-12-17
+Delaware,DE,Milford-Seaford,3.21,3.6457,4.0084,5.3463,U.S Dollar,US Gallon,2026-12-17
+Delaware,DE,Wilmington-Newark (DE only),3.2393,3.9895,4.2164,5.364,U.S Dollar,US Gallon,2026-12-17
+District of Columbia,DC,Washington (DC only),3.8484,4.5081,4.9012,6.0883,U.S Dollar,US Gallon,2026-12-17
+District of Columbia,DC,Washington (Entire Metro Average),3.5058,4.1005,4.4613,5.6321,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Bradenton-Sarasota-Venice,3.3166,3.8216,4.1544,5.0438,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Crestview-Fort Walton Beach,3.0922,3.5483,3.9956,4.5973,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Daytona Beach,3.3274,3.7811,4.1469,5.1999,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Fort Lauderdale,3.3686,3.8371,4.129,5.3894,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Fort Myers-Cape Coral,3.3421,3.8535,4.1379,5.0318,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Gainesville,3.383,3.9072,4.3027,5.3883,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Homosassa Springs,3.265,3.7108,4.0156,4.8476,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Jacksonville,3.2831,3.7488,4.124,5.0401,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Lakeland-Winter Haven,3.3165,3.806,4.1664,5.0835,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Melbourne-Titusville,3.2853,3.7741,4.1452,5.0994,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Miami,3.3362,3.763,4.0245,5.1695,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Naples,3.3984,3.8485,4.1762,5.2111,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Ocala,3.2956,3.7628,4.1364,5.1019,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Orlando,3.3389,3.7803,4.114,5.1686,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Panama City,3.0479,3.544,3.9481,4.6779,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Pensacola,3.107,3.6085,3.9799,4.508,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Port St. Lucie,3.3316,3.8022,4.1341,5.2328,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Punta Gorda,3.28,3.8156,4.1698,5.0581,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Sebastian-Vero Beach,3.3274,3.8525,4.3006,5.1842,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Sebring,3.3443,3.8177,4.1334,5.0407,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Tallahassee,3.214,3.6814,4.0318,4.8063,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,Tampa-St. Petersburg-Clearwater,3.3353,3.8423,4.1769,5.178,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,The Villages,3.2772,3.761,4.0404,4.6645,U.S Dollar,US Gallon,2026-12-17
+Florida,FL,West Palm Beach-Boca Raton,3.5121,4.0149,4.3566,5.3222,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Albany,2.8515,3.358,3.7866,4.7254,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Athens,2.8023,3.2668,3.6626,4.7681,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Atlanta,2.8914,3.4174,3.8688,4.8309,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Augusta-Aiken (GA only),2.8884,3.3733,3.771,4.6027,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Brunswick,2.7993,3.2286,3.6255,4.4472,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Catoosa-Dade-Walker,2.801,3.2039,3.6097,4.5894,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Columbus (GA only),2.9711,3.4772,3.9087,4.9222,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Dalton,2.8417,3.3199,3.7792,4.589,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Gainesville,2.8357,3.3386,3.7876,4.7722,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Hinesville-Fort Stewart,2.9581,3.2596,3.6823,4.7823,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Macon,2.944,3.4429,3.8157,4.8299,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Rome,2.8644,3.4135,3.8508,4.8093,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Savannah,3.0165,3.5154,3.8936,4.681,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Valdosta,2.8529,3.2618,3.616,4.4899,U.S Dollar,US Gallon,2026-12-17
+Georgia,GA,Warner Robins,2.8288,3.2878,3.6918,4.6333,U.S Dollar,US Gallon,2026-12-17
+Hawaii,HI,Hilo,5.628,5.9969,6.1557,7.1146,U.S Dollar,US Gallon,2026-12-17
+Hawaii,HI,Honolulu,5.4765,5.7826,6.0381,7.0667,U.S Dollar,US Gallon,2026-12-17
+Hawaii,HI,Kahului,5.5544,5.8928,5.9233,7.3375,U.S Dollar,US Gallon,2026-12-17
+Hawaii,HI,Lihue (Kauai),5.6883,6.223,6.219,7.455,U.S Dollar,US Gallon,2026-12-17
+Hawaii,HI,Wailuku,5.5544,5.8928,5.9233,7.3375,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Boise City,3.1824,3.4259,3.6423,4.9604,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Coeur D'Alene,2.8369,3.1653,3.4049,4.9022,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Franklin,3.274,3.589,3.774,5.099,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Idaho Falls,3.056,3.4213,3.7566,5.0219,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Lewiston,3.0538,3.4757,3.787,5.1052,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Pocatello,3.0057,3.3859,3.6266,5.0844,U.S Dollar,US Gallon,2026-12-17
+Idaho,ID,Twin Falls,3.3027,3.5767,3.8571,4.9782,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Alexander County,3.899,0.0,0.0,0.0,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Bloomington-Normal,3.3786,3.9485,4.4908,5.0482,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Carbondale-Marion,3.624,4.187,4.6758,5.0124,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Champaign-Urbana,3.4055,3.9517,4.5226,4.8137,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Chicago Metro,3.6515,4.2679,4.856,5.279,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,City of Chicago,3.9522,4.6627,5.2461,5.9733,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Danville,3.2299,3.6812,4.389,4.6617,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Davenport-Moline-Rock Island (IL only),3.714,4.2804,4.7307,5.4158,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Decatur,3.2216,3.8605,4.4481,5.0834,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,East Saint Louis,3.439,3.9225,4.358,5.2019,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Elgin,3.4728,4.0972,4.7014,5.2398,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Kankakee-Bradley,3.4525,4.0529,4.646,5.0627,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Lake County,3.5222,4.1764,4.7596,5.2435,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Peoria-Pekin,3.6922,4.3611,4.9255,5.4874,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Quincy,3.3773,4.1861,4.4957,5.2615,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Rockford,3.5036,4.0995,4.6822,5.1874,U.S Dollar,US Gallon,2026-12-17
+Illinois,IL,Springfield,3.3939,4.0111,4.6169,4.7098,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Bloomington,3.3103,3.899,4.4666,5.4796,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Clarksville,3.2008,3.7225,4.2161,5.3051,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Columbus,3.3221,3.8574,4.462,5.0399,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Dearborn-Franklin-Ohio-Union,3.1326,3.6257,4.193,5.0378,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Elkhart,3.3084,3.9387,4.4535,5.1757,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Evansville,3.2265,3.7757,4.1815,5.5574,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Fort Wayne,3.2748,3.8619,4.4331,5.254,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Gary,3.3223,3.8783,4.3947,5.0841,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Indianapolis,3.2885,3.9679,4.4953,5.3774,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Kokomo,3.1238,3.7801,4.2983,5.6186,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Lafayette,3.3304,3.8971,4.4164,5.3832,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Michigan City-La Porte,3.3067,3.8679,4.4139,4.9006,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Muncie,3.2688,3.8355,4.372,5.1715,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,South Bend,3.343,3.9449,4.5062,5.5818,U.S Dollar,US Gallon,2026-12-17
+Indiana,IN,Terre Haute,3.2033,3.7563,4.2785,4.8511,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Ames,2.8103,3.459,3.6378,3.972,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Cedar Rapids,2.8543,3.2819,3.8316,4.6518,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Council Bluffs,3.0331,3.4498,3.9435,4.9665,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Davenport-Moline-Rock Island (IA only),2.9466,3.3829,3.9599,4.8162,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Des Moines,2.8259,3.3147,3.6931,4.0451,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Dubuque,2.9738,3.539,4.021,4.5759,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Iowa City,2.9749,3.3865,3.9557,4.728,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Sioux City (IA only),2.8421,3.0973,3.6636,4.7525,U.S Dollar,US Gallon,2026-12-17
+Iowa,IA,Waterloo-Cedar Falls,2.8106,3.082,3.7167,4.6884,U.S Dollar,US Gallon,2026-12-17
+Kansas,KS,Kansas City (KS only),3.0932,3.4847,3.8692,4.3415,U.S Dollar,US Gallon,2026-12-17
+Kansas,KS,Lawrence,3.0749,3.4735,3.9914,4.5033,U.S Dollar,US Gallon,2026-12-17
+Kansas,KS,Manhattan,3.1453,3.5263,4.0867,4.3231,U.S Dollar,US Gallon,2026-12-17
+Kansas,KS,Topeka,2.9813,3.3607,3.7483,4.2379,U.S Dollar,US Gallon,2026-12-17
+Kansas,KS,Wichita,2.8931,3.1561,3.3829,4.423,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Bowling Green,3.0016,3.5464,3.9398,4.4001,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Covington,2.918,3.4782,3.9737,4.9718,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Elizabethtown-Fort Knox,2.7462,3.3158,3.7974,4.4697,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Henderson,2.8186,3.4363,3.787,4.5796,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Hopkinsville,2.9644,3.4309,3.845,4.5597,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Huntington-Ashland (KY only),3.0788,3.6421,4.0501,5.1897,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Lexington,3.0209,3.6432,4.0635,5.1786,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Louisville (KY only),2.9269,3.5472,3.9799,4.6026,U.S Dollar,US Gallon,2026-12-17
+Kentucky,KY,Owensboro,2.8526,3.4475,4.1538,4.9777,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Alexandria,3.0688,3.5981,3.992,5.0174,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Baton Rouge,3.0147,3.5282,3.9674,4.7855,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Hammond,2.9832,3.4767,3.9136,4.7096,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Houma-Thibodaux,3.1329,3.5946,3.9306,4.7236,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Lafayette,3.0141,3.5001,3.9707,4.7994,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Lake Charles,3.0998,3.7528,4.1285,4.759,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Monroe,2.8917,3.3664,3.8101,4.4802,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,New Orleans,2.9813,3.6417,4.035,4.8399,U.S Dollar,US Gallon,2026-12-17
+Louisiana,LA,Shreveport-Bossier City,2.9763,3.4428,3.8326,4.4695,U.S Dollar,US Gallon,2026-12-17
+Maine,ME,Bangor,3.4329,3.982,4.5324,5.5727,U.S Dollar,US Gallon,2026-12-17
+Maine,ME,Lewiston-Auburn,3.3904,4.0064,4.4861,5.7363,U.S Dollar,US Gallon,2026-12-17
+Maine,ME,Portland,3.3597,3.9229,4.3559,5.5299,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Annapolis,3.2755,3.9016,4.1985,5.367,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Baltimore,3.2457,3.7851,4.1075,5.3615,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Bowie-St. Charles,3.3145,4.1008,4.385,5.5027,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Cumberland (MD Only),3.7276,4.1767,4.6283,4.9301,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Frederick,3.2961,3.7993,4.0848,5.3356,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Hagerstown,3.1573,3.5679,3.9919,5.1299,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Salisbury,3.231,3.7021,4.0059,5.3839,U.S Dollar,US Gallon,2026-12-17
+Maryland,MD,Washington (MD only),3.3936,4.0699,4.3925,5.4982,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Barnstable-Yarmouth,3.5597,4.1441,4.5469,5.5987,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Boston (MA only),3.4244,4.1368,4.5313,5.484,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Cambridge-Newton-Framingham,3.4565,4.1378,4.5648,5.6079,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Pittsfield,3.7129,4.3115,4.7525,5.7461,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Seekonk,3.2568,3.9418,4.3155,5.195,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Springfield,3.335,4.007,4.4206,5.6031,U.S Dollar,US Gallon,2026-12-17
+Massachusetts,MA,Worcester,3.4614,4.1571,4.6141,5.5631,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Ann Arbor,3.4602,4.1205,4.7462,5.4324,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Benton Harbor,3.3656,4.021,4.6176,5.1484,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Flint,3.4178,4.0505,4.6792,4.9409,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Grand Rapids-Muskegon-Holland,3.4279,4.0592,4.6354,4.9978,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Jackson,3.4267,4.0784,4.6615,5.269,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Lansing-East Lansing,3.4887,4.1337,4.702,5.27,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Marquette,3.2614,4.1168,4.5428,5.3317,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Metro Detroit,3.4198,4.1532,4.7915,5.3645,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Saginaw-Bay City-Midland,3.449,4.096,4.667,5.3499,U.S Dollar,US Gallon,2026-12-17
+Michigan,MI,Traverse City,3.4697,4.0735,4.7504,5.5323,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Duluth-Superior (MN only),3.0449,3.6152,3.9655,5.0772,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Houston County,3.0873,0.0,4.269,4.6561,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Mankato,3.0142,3.412,4.0478,4.4121,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Minneapolis-St. Paul (MN only),3.0539,3.5486,4.0582,4.8732,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Moorhead,2.9163,3.2108,3.8098,4.4645,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Polk County,3.0648,3.3047,4.2147,4.8435,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,Rochester,3.044,3.4759,4.1481,4.6308,U.S Dollar,US Gallon,2026-12-17
+Minnesota,MN,St. Cloud,2.9275,3.3913,3.9729,4.2745,U.S Dollar,US Gallon,2026-12-17
+Mississippi,MS,Biloxi-Gulfport-Pascagoula,2.9369,3.4407,3.8186,4.5176,U.S Dollar,US Gallon,2026-12-17
+Mississippi,MS,Hattiesburg,2.9601,3.4552,3.7844,4.7583,U.S Dollar,US Gallon,2026-12-17
+Mississippi,MS,Jackson,3.0879,3.6044,4.0317,4.7695,U.S Dollar,US Gallon,2026-12-17
+Mississippi,MS,South Haven - Olive Branch,3.1011,3.7584,4.1691,4.927,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,Cape Girardeau,3.0953,3.465,3.8843,4.9742,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,Columbia,2.8966,3.264,3.6085,4.7777,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,Jefferson City,2.997,3.3022,3.6749,4.9316,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,Joplin,2.8151,3.1757,3.5042,4.1534,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,Kansas City (MO only),3.0521,3.456,3.8076,4.3955,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,Springfield,2.8394,3.2014,3.5236,4.4936,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,St. Joseph,3.0067,3.4328,3.8473,4.1751,U.S Dollar,US Gallon,2026-12-17
+Missouri,MO,St. Louis (MO only),2.9557,3.368,3.7143,4.672,U.S Dollar,US Gallon,2026-12-17
+Montana,MT,Billings,3.2342,3.6095,4.0358,4.5033,U.S Dollar,US Gallon,2026-12-17
+Montana,MT,Great Falls,3.2582,3.5475,3.8823,4.4838,U.S Dollar,US Gallon,2026-12-17
+Montana,MT,Missoula,3.3035,3.6044,3.8873,4.539,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,Columbus,2.889,3.549,3.5419,4.893,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,Grand Island,3.3523,3.484,4.0569,4.6871,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,Kearney,3.3944,3.854,4.0334,5.113,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,Lincoln,3.2902,3.5325,4.1259,4.7158,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,Norfolk,2.9601,3.3057,4.154,4.6723,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,North Platte,3.5347,3.791,4.179,4.5213,U.S Dollar,US Gallon,2026-12-17
+Nebraska,NE,Omaha (NE only),2.995,3.2774,3.856,4.1737,U.S Dollar,US Gallon,2026-12-17
+Nevada,NV,Las Vegas (NV only),4.3957,4.7565,5.0904,6.1416,U.S Dollar,US Gallon,2026-12-17
+Nevada,NV,Reno,4.3263,4.578,4.8039,5.8781,U.S Dollar,US Gallon,2026-12-17
+New Hampshire,NH,Manchester,3.4477,4.1169,4.5285,5.4808,U.S Dollar,US Gallon,2026-12-17
+New Hampshire,NH,Portsmouth-Rochester (NH only),3.3747,3.9998,4.451,5.4445,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Atlantic City,3.5527,4.1666,4.451,5.5423,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Bergen-Passaic,3.4319,4.1634,4.4866,5.3006,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Cape May,3.9117,4.3799,4.6382,5.8163,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Middlesex-Somerset-Hunterdon,3.4214,4.031,4.3923,5.2445,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Monmouth-Ocean,3.4347,4.1114,4.3765,5.381,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Newark,3.504,4.1615,4.5284,5.4345,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Parsippany-Troy Hills,3.3983,4.0495,4.4014,5.3702,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Philadelphia (NJ Only),3.4279,4.0424,4.318,5.3415,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Trenton,3.3909,3.9473,4.345,5.2551,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Vineland,3.5851,4.1553,4.3822,5.5816,U.S Dollar,US Gallon,2026-12-17
+New Jersey,NJ,Warren County,3.2908,3.9135,4.2269,5.1895,U.S Dollar,US Gallon,2026-12-17
+New Mexico,NM,Albuquerque,3.0717,3.556,3.872,4.5572,U.S Dollar,US Gallon,2026-12-17
+New Mexico,NM,Farmington,3.3424,3.7031,4.0124,4.8499,U.S Dollar,US Gallon,2026-12-17
+New Mexico,NM,Las Cruces,3.0958,3.6025,3.934,4.6753,U.S Dollar,US Gallon,2026-12-17
+New Mexico,NM,Santa Fe,3.124,3.6176,3.9581,4.6969,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Albany-Schenectady-Troy,3.5721,4.2304,4.6948,5.6842,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Batavia,3.8621,4.5026,4.8628,5.7995,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Binghamton,3.7316,4.2161,4.6509,5.8067,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Buffalo-Niagara Falls,3.8548,4.3892,4.7831,5.8898,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Dutchess-Putnam County,3.7071,4.4241,4.7957,5.7819,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Elmira,3.5766,4.0529,4.459,5.3323,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Glens Falls,3.6348,4.1448,4.6015,5.6531,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Ithaca,3.8737,4.3684,4.784,5.8459,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Kingston,3.5354,4.2174,4.6216,5.6637,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Nassau-Suffolk,3.4998,4.0834,4.4575,5.8781,U.S Dollar,US Gallon,2026-12-17
+New York,NY,New York,3.6006,4.1944,4.5715,5.9954,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Rochester,3.8107,4.3318,4.7294,5.8833,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Syracuse,3.685,4.2272,4.6478,5.8036,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Utica-Rome,3.6913,4.2683,4.6687,5.8102,U.S Dollar,US Gallon,2026-12-17
+New York,NY,Watertown-Fort Drum,3.6095,4.1572,4.5674,5.854,U.S Dollar,US Gallon,2026-12-17
+New York,NY,White Plains,3.8115,4.5165,4.8944,5.9464,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Asheville,3.288,3.7728,4.1779,5.0069,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Burlington,3.2297,3.737,4.1226,4.8847,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Charlotte-Gastonia-Rock Hill (NC only),3.1452,3.6418,4.0298,4.8184,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Durham-Chapel Hill,3.2661,3.7145,4.1184,5.13,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Fayetteville,3.1663,3.6312,4.0548,4.738,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Goldsboro,3.1282,3.6788,4.0424,4.6476,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Greensboro,3.2065,3.669,4.089,4.9635,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Hickory-Lenoir-Morganton,3.1223,3.5589,3.9786,4.7392,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Jacksonville,3.2078,3.781,4.1466,4.8729,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,New Bern,3.1398,3.6399,4.1032,4.8916,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Norfolk-Virginia Beach-Newport News,3.203,3.8433,4.0465,5.0969,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Raleigh,3.2465,3.7086,4.1006,5.002,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Rocky Mount,3.1567,3.651,4.0314,4.879,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Wilmington,3.1195,3.7208,4.113,4.8088,U.S Dollar,US Gallon,2026-12-17
+North Carolina,NC,Winston-Salem,3.2054,3.7062,4.1032,4.9513,U.S Dollar,US Gallon,2026-12-17
+North Dakota,ND,Bismarck,3.1223,3.5464,3.9472,4.599,U.S Dollar,US Gallon,2026-12-17
+North Dakota,ND,Fargo-Moorhead (ND only),2.6749,3.0485,3.4857,4.2325,U.S Dollar,US Gallon,2026-12-17
+North Dakota,ND,Grand Forks (ND only),3.0436,3.3715,3.7161,4.6676,U.S Dollar,US Gallon,2026-12-17
+North Dakota,ND,Minot,3.2087,3.5884,3.92,4.8832,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Akron,2.6934,3.2328,3.7671,4.9532,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Belmont County,2.7764,3.3581,3.8637,4.972,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Canton-Massillon,2.6916,3.2058,3.7407,4.9685,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Cincinnati (OH only),2.6445,3.1698,3.7176,4.7758,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Cleveland-Lorain-Elyria,2.7874,3.3785,3.9683,5.489,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Columbus,2.7548,3.3075,3.8354,5.4182,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Dayton,2.6407,3.201,3.7385,4.5216,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Lawerence County,2.8895,3.4072,3.8715,5.299,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Lima,2.5757,3.1575,3.6579,4.361,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Mansfield,2.7035,3.2819,3.784,5.1304,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Springfield,2.6366,3.1896,3.6869,4.3521,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Steubenville-Weirton (OH only),2.8511,3.3625,3.864,5.0537,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Toledo,2.5566,3.086,3.626,4.5164,U.S Dollar,US Gallon,2026-12-17
+Ohio,OH,Youngstown-Warren,2.6571,3.2108,3.781,5.0305,U.S Dollar,US Gallon,2026-12-17
+Oklahoma,OK,Lawton,2.8373,3.2573,3.5811,4.4545,U.S Dollar,US Gallon,2026-12-17
+Oklahoma,OK,Le Flore-Sequoyah,2.819,3.3157,3.762,4.5129,U.S Dollar,US Gallon,2026-12-17
+Oklahoma,OK,Oklahoma City,2.8623,3.3383,3.6021,4.1271,U.S Dollar,US Gallon,2026-12-17
+Oklahoma,OK,Tulsa,2.6167,2.9489,3.2181,3.9502,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Albany,3.4073,3.5981,4.0311,5.2461,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Bend,3.6861,3.9584,4.2709,5.5707,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Corvallis,3.3578,3.6136,3.9554,5.2745,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Eugene-Springfield,3.6965,3.9254,4.1722,5.5199,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Grants Pass,3.9761,3.904,4.1517,5.67,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Medford-Ashland,3.8128,3.9935,4.3201,5.6976,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Pendleton,3.8259,4.1368,4.47,5.5605,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Portland-Vancouver (OR only),3.873,4.1664,4.4212,5.8483,U.S Dollar,US Gallon,2026-12-17
+Oregon,OR,Salem,3.641,3.9513,4.1544,5.6066,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Allentown-Bethlehem-Easton,3.5217,4.0227,4.3883,5.7977,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Altoona,3.6779,4.0999,4.5048,6.2045,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Bloomsburg-Berwick,3.4443,3.8643,4.227,5.5525,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Chambersburg-Waynesboro,3.4143,3.8111,4.1949,5.6445,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,East Stroudsburg,3.6857,4.2451,4.587,5.77,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Erie,3.6764,4.1538,4.5692,5.8211,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Gettysburg,3.5737,4.0808,4.6702,5.7553,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Harrisburg,3.4393,3.903,4.3237,5.8297,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Johnstown,3.8631,4.2877,4.7171,6.072,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Lancaster,3.5079,3.9927,4.389,5.9224,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Lebanon,3.493,3.927,4.3668,5.785,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Mercer County,3.7363,4.3366,4.729,6.0927,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Philadelphia (PA only),3.6446,4.2587,4.5797,5.7731,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Pittsburgh,3.9465,4.4396,4.8668,6.0958,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Reading,3.6367,4.0943,4.4733,5.7488,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Scranton--Wilkes-Barre--Hazleton,3.6536,4.0841,4.492,5.8145,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,State College,3.8326,4.3125,4.7138,5.8576,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,Williamsport,3.6194,4.1109,4.5265,5.8364,U.S Dollar,US Gallon,2026-12-17
+Pennsylvania,PA,York,3.5107,3.9507,4.354,5.8,U.S Dollar,US Gallon,2026-12-17
+Rhode Island,RI,Providence-Fall River-Warwick (RI only),3.3674,4.114,4.4885,5.3488,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Aiken-Edgfield County,3.0392,3.52,3.8724,4.6105,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Charleston-North Charleston,3.1797,3.6338,4.042,4.6724,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Columbia,3.0581,3.5455,3.914,4.7325,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Florence,3.0768,3.5512,3.9473,4.5196,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Greenville,3.0259,3.4588,3.8461,4.6032,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Hilton Head-Bluffton,3.3691,3.906,4.2877,5.2914,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Myrtle Beach,3.0611,3.539,3.9723,4.6445,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Rock Hill,2.9998,3.4658,3.868,4.7379,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Spartanburg,3.0576,3.5338,3.9185,4.5883,U.S Dollar,US Gallon,2026-12-17
+South Carolina,SC,Sumter,3.2553,3.7453,4.2228,5.0442,U.S Dollar,US Gallon,2026-12-17
+South Dakota,SD,North Sioux City,2.8807,3.009,3.6023,4.2434,U.S Dollar,US Gallon,2026-12-17
+South Dakota,SD,Rapid City,3.0423,3.2572,3.8117,4.7662,U.S Dollar,US Gallon,2026-12-17
+South Dakota,SD,Sioux Falls,2.7236,3.2417,3.6614,4.1711,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Chattanooga (TN only),2.9244,3.3903,3.7548,4.5918,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Clarksville-Hopkinsville (TN only),2.8463,3.3513,3.7339,4.7775,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Cleveland,3.0091,3.5031,3.9201,4.7197,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Jackson,3.2239,3.8008,4.2366,4.8879,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Johnson City,3.0117,3.5378,3.9393,5.129,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Kingsport-Bristol,2.9752,3.418,3.8066,5.0889,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Knoxville,2.9609,3.363,3.8267,4.9275,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Memphis (TN only),3.1446,3.8033,4.2578,5.0472,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Morristown,2.9214,3.3753,3.7479,4.8331,U.S Dollar,US Gallon,2026-12-17
+Tennessee,TN,Nashville,2.9851,3.5347,3.9626,4.9255,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Abilene,2.9738,3.3536,3.72,4.4761,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Amarillo,2.7808,3.1796,3.5756,4.3621,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Austin-San Marcos,2.9556,3.4666,3.8313,4.5439,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Beaumont-Port Arthur,2.9267,3.4295,3.8903,4.7535,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Brownsville-Harlingen,2.8745,3.4544,3.8626,4.3084,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,College Station-Bryan,2.9682,3.5225,3.9319,4.8949,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Corpus Christi,2.941,3.5419,3.9495,4.2724,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Dallas,2.9566,3.4225,3.792,4.504,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,El Paso,3.0513,3.5805,3.9087,4.6512,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Fort Worth-Arlington,2.9407,3.416,3.7716,4.5008,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Galveston-Texas City,2.9086,3.4802,3.9631,4.7877,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Houston,2.9038,3.5686,3.9985,4.7391,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Killeen-Temple-Fort Hood,2.976,3.461,3.8025,4.3802,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Laredo,2.8975,3.4827,3.8797,4.2952,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Longview,2.9381,3.4474,3.8619,4.6628,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Lubbock,2.7439,3.2727,3.5801,4.5948,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,McAllen-Edinburg-Mission,2.8245,3.4098,3.8361,4.1711,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Midland,3.131,3.713,3.9839,4.5541,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Odessa,3.1417,3.6634,3.9915,4.5696,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,San Angelo,3.1704,3.6869,3.9169,4.6909,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,San Antonio,2.9585,3.4711,3.8371,4.4494,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Sherman-Denison,2.8226,3.2522,3.5658,4.3985,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Texarkana (TX only),2.989,3.5446,3.8874,4.6477,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Tyler,2.8773,3.3502,3.6621,4.6204,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Victoria,3.02,3.4354,3.8962,4.5304,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Waco,2.9915,3.4582,3.82,4.4398,U.S Dollar,US Gallon,2026-12-17
+Texas,TX,Wichita Falls,2.9564,3.4078,3.7906,4.5516,U.S Dollar,US Gallon,2026-12-17
+Utah,UT,Logan,3.3128,3.5923,3.876,5.1032,U.S Dollar,US Gallon,2026-12-17
+Utah,UT,Ogden,3.0593,3.3811,3.6206,4.7728,U.S Dollar,US Gallon,2026-12-17
+Utah,UT,Provo-Orem,2.94,3.2222,3.4906,4.9666,U.S Dollar,US Gallon,2026-12-17
+Utah,UT,Salt Lake City,2.9743,3.2857,3.536,4.9163,U.S Dollar,US Gallon,2026-12-17
+Utah,UT,St. George,3.5886,3.8647,4.1431,5.2728,U.S Dollar,US Gallon,2026-12-17
+Vermont,VT,Burlington,3.614,4.2373,4.7532,5.4561,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Blacksburg-Christiansburg-Radford,3.1968,3.6951,4.1005,5.2786,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Bristol-Scott-Washington,3.1913,3.7611,4.0296,5.134,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Charlottesville,3.2887,3.7838,4.2178,5.5488,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Fredericksburg,3.3639,3.8628,4.2263,5.4014,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Harrisonburg,3.252,3.6257,4.0021,5.3207,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Lynchburg,3.1766,3.6525,4.0593,5.3929,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Norfolk-Virginia Beach-Newport News,3.3487,3.8509,4.2304,5.5891,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Richmond-Petersburg,3.3194,3.8409,4.2412,5.4177,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Roanoke,3.1784,3.7018,4.1245,5.3008,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Staunton-Waynesboro,3.1795,3.5863,4.0116,5.3467,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,"Washington, DC, (VA Only)",3.5206,4.1039,4.4619,5.6994,U.S Dollar,US Gallon,2026-12-17
+Virginia,VA,Winchester,3.0356,3.4552,3.8682,5.2526,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Bellingham,3.9596,4.3257,4.5717,5.6367,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Bremerton,4.3694,4.6659,4.9529,6.3377,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Clarkson,3.519,0.0,3.849,5.149,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Longview,4.0334,4.3446,4.6897,5.9369,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Mount Vernon-Anacortes,3.9205,4.1695,4.3994,5.6097,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Olympia,4.0749,4.2717,4.5107,6.3033,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Richland-Kennewick-Pasco,4.0119,4.3668,4.6557,6.0643,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Seattle-Bellevue-Everett,4.4058,4.6626,4.9063,6.2525,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Spokane,3.5007,3.7842,4.1286,6.0012,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Tacoma,4.2325,4.4884,4.743,6.2376,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Vancouver,4.0781,4.2948,4.6071,6.099,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Walla Walla,4.0154,4.2719,4.5717,6.2254,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Wenatchee,3.9239,4.109,4.417,5.9705,U.S Dollar,US Gallon,2026-12-17
+Washington,WA,Yakima,3.8964,4.2727,4.6585,5.834,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Beckley,3.4082,3.8475,4.2682,5.1725,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Charleston,3.3201,3.7815,4.2393,5.4794,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Hampshire County,3.3528,3.779,4.159,5.334,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Huntington,3.2858,3.7197,4.1552,5.3983,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Jefferson County,3.2173,3.6543,4.0297,5.2204,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Mineral County,3.339,3.831,4.2165,5.367,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Morgantown,3.3831,3.8048,4.2779,5.7592,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Parkersburg-Marietta (WV only),3.2711,3.7267,4.2037,5.981,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Steubenville-Weirton (WV only),3.2277,3.7079,4.198,5.3634,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,"Washington, DC (WV Only)",3.1662,3.5919,3.9852,4.9537,U.S Dollar,US Gallon,2026-12-17
+West Virginia,WV,Wheeling (WV only),3.1813,3.6222,4.0535,5.1171,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Appleton,2.9592,3.5766,4.2039,4.9252,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Eau Claire,2.8957,3.3065,3.8812,4.912,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Fond du Lac,2.9296,3.524,4.2403,4.6473,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Green Bay,3.0247,3.6864,4.2511,4.9613,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Janesville-Beloit,2.9626,3.6046,4.1941,4.7113,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Kenosha County,2.9834,3.471,4.0854,4.9445,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,La Crosse (WI only),3.0937,3.1657,4.3053,4.6162,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Madison,3.0474,3.7238,4.3328,4.8246,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Milwaukee-Waukesha,2.9846,3.5941,4.0897,4.9667,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Oshkosh,3.0111,3.6976,4.2885,4.8973,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Pierce -St. Croix County,3.1051,3.5469,4.1014,4.98,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Racine,2.9328,3.5661,4.0893,4.8129,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Sheboygan,2.9592,3.5828,4.1487,5.0373,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Superior,2.9465,3.3557,3.909,4.819,U.S Dollar,US Gallon,2026-12-17
+Wisconsin,WI,Wausau,3.0884,3.8028,4.3404,5.066,U.S Dollar,US Gallon,2026-12-17
+Wyoming,WY,Casper,2.9702,3.2678,3.5925,4.7506,U.S Dollar,US Gallon,2026-12-17
+Wyoming,WY,Cheyenne,2.6608,3.0157,3.3153,4.7607,U.S Dollar,US Gallon,2026-12-17
