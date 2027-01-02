@@ -1,0 +1,52 @@
+State-Name,State-Abbreviation,Regular,Mid-Grade,Premium,Diesel,Currency,Unit,Date
+Alabama,AL,3.0246,3.5347,3.9423,4.6566,U.S Dollar,US Gallon,2027-01-01
+Alaska,AK,3.8276,4.055,4.3084,5.2574,U.S Dollar,US Gallon,2027-01-01
+Arizona,AZ,3.4069,3.7664,4.1051,4.8884,U.S Dollar,US Gallon,2027-01-01
+Arkansas,AR,2.9239,3.424,3.8024,4.3527,U.S Dollar,US Gallon,2027-01-01
+California,CA,5.1831,5.4119,5.6129,6.6415,U.S Dollar,US Gallon,2027-01-01
+Colorado,CO,3.0524,3.4626,3.7947,4.3117,U.S Dollar,US Gallon,2027-01-01
+Connecticut,CT,3.4335,4.1616,4.5779,5.5353,U.S Dollar,US Gallon,2027-01-01
+Delaware,DE,3.1048,3.7782,4.0672,5.1128,U.S Dollar,US Gallon,2027-01-01
+District of Columbia,DC,3.79,4.4759,4.8264,5.9654,U.S Dollar,US Gallon,2027-01-01
+Florida,FL,3.1996,3.6674,4.0101,4.866,U.S Dollar,US Gallon,2027-01-01
+Georgia,GA,2.9325,3.4509,3.8823,4.5559,U.S Dollar,US Gallon,2027-01-01
+Hawaii,HI,5.4917,5.7648,6.0353,7.1117,U.S Dollar,US Gallon,2027-01-01
+Idaho,ID,3.0987,3.3987,3.6808,4.6477,U.S Dollar,US Gallon,2027-01-01
+Illinois,IL,3.6034,4.2224,4.7785,4.8064,U.S Dollar,US Gallon,2027-01-01
+Indiana,IN,3.4886,4.0736,4.5985,4.9087,U.S Dollar,US Gallon,2027-01-01
+Iowa,IA,2.8602,3.1602,3.7746,4.2218,U.S Dollar,US Gallon,2027-01-01
+Kansas,KS,2.8928,3.2473,3.6243,4.1491,U.S Dollar,US Gallon,2027-01-01
+Kentucky,KY,3.0262,3.613,4.0508,4.5767,U.S Dollar,US Gallon,2027-01-01
+Louisiana,LA,3.0023,3.5354,3.9349,4.5472,U.S Dollar,US Gallon,2027-01-01
+Maine,ME,3.3445,3.8769,4.3696,5.3797,U.S Dollar,US Gallon,2027-01-01
+Maryland,MD,3.2374,3.8592,4.1692,5.1433,U.S Dollar,US Gallon,2027-01-01
+Massachusetts,MA,3.3424,4.0108,4.4282,5.3501,U.S Dollar,US Gallon,2027-01-01
+Michigan,MI,3.3463,3.9905,4.588,4.8211,U.S Dollar,US Gallon,2027-01-01
+Minnesota,MN,3.0254,3.5103,4.0405,4.4949,U.S Dollar,US Gallon,2027-01-01
+Mississippi,MS,3.036,3.5202,3.9251,4.5029,U.S Dollar,US Gallon,2027-01-01
+Missouri,MO,2.9756,3.3822,3.7221,4.2152,U.S Dollar,US Gallon,2027-01-01
+Montana,MT,3.2482,3.5711,3.912,4.3316,U.S Dollar,US Gallon,2027-01-01
+Nebraska,NE,3.0629,3.306,3.8349,4.2583,U.S Dollar,US Gallon,2027-01-01
+Nevada,NV,4.1867,4.4798,4.7971,5.5597,U.S Dollar,US Gallon,2027-01-01
+New Hampshire,NH,3.2892,3.8874,4.338,5.2299,U.S Dollar,US Gallon,2027-01-01
+New Jersey,NJ,3.3561,3.9834,4.2925,5.0878,U.S Dollar,US Gallon,2027-01-01
+New Mexico,NM,3.1198,3.5662,3.893,4.4508,U.S Dollar,US Gallon,2027-01-01
+New York,NY,3.5355,4.1105,4.5052,5.6524,U.S Dollar,US Gallon,2027-01-01
+North Carolina,NC,3.1501,3.6399,4.0365,4.6816,U.S Dollar,US Gallon,2027-01-01
+North Dakota,ND,3.0199,3.3876,3.7556,4.4957,U.S Dollar,US Gallon,2027-01-01
+Ohio,OH,2.8817,3.442,3.9815,4.5553,U.S Dollar,US Gallon,2027-01-01
+Oklahoma,OK,2.8118,3.2545,3.5563,3.964,U.S Dollar,US Gallon,2027-01-01
+Oregon,OR,3.6895,3.9544,4.2428,5.3402,U.S Dollar,US Gallon,2027-01-01
+Pennsylvania,PA,3.5806,4.0826,4.4634,5.6457,U.S Dollar,US Gallon,2027-01-01
+Rhode Island,RI,3.3008,4.0312,4.4274,5.1843,U.S Dollar,US Gallon,2027-01-01
+South Carolina,SC,3.0139,3.5031,3.8939,4.3988,U.S Dollar,US Gallon,2027-01-01
+South Dakota,SD,3.0261,3.2934,3.8018,4.2389,U.S Dollar,US Gallon,2027-01-01
+Tennessee,TN,3.0162,3.5434,3.9476,4.5699,U.S Dollar,US Gallon,2027-01-01
+Texas,TX,2.9318,3.4645,3.842,4.271,U.S Dollar,US Gallon,2027-01-01
+Utah,UT,3.0909,3.3669,3.6049,4.617,U.S Dollar,US Gallon,2027-01-01
+Vermont,VT,3.517,4.1339,4.5691,5.2435,U.S Dollar,US Gallon,2027-01-01
+Virginia,VA,3.2303,3.7591,4.1571,5.2823,U.S Dollar,US Gallon,2027-01-01
+Washington,WA,4.0732,4.3654,4.6268,5.7923,U.S Dollar,US Gallon,2027-01-01
+West Virginia,WV,3.1573,3.579,4.0073,5.2618,U.S Dollar,US Gallon,2027-01-01
+Wisconsin,WI,2.9415,3.5653,4.103,4.502,U.S Dollar,US Gallon,2027-01-01
+Wyoming,WY,3.1718,3.5065,3.791,4.6763,U.S Dollar,US Gallon,2027-01-01
